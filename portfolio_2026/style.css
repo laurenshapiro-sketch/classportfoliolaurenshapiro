@@ -1,19 +1,25 @@
 body {
-    width: 70%;
-    margin: 0 auto;
-    margin-top: 12px;
-    margin-bottom: 40px;
-    background-color: #dad9d9;
+  width: 70%;
+  margin: 0 auto;
+  margin-top: 12px;
+  margin-bottom: 40px;
+  background-color: #dad9d9;
 }
 
 #header {
   width: 100%;
 }
 
+img {
+  max-width: 100%;
+  height: auto;
+}
+
 h2 {
   color: #2296af;
 }
 
+h3,
 p {
   font-family: sans-serif;
 }
