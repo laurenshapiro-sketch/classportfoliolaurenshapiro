@@ -1,11 +1,4 @@
-
-/* ========================================
-   ART 74 PORTFOLIO
-   Lauren Shapiro
-   ======================================== */
-
-
-/* ---------- General Page Styling ---------- */
+/* General Page Styling */
 
 * {
   box-sizing: border-box;
@@ -16,81 +9,60 @@ html {
 }
 
 body {
-  width: 70%;
-  max-width: 1200px;
-
-  margin: 12px auto 40px;
-
-  padding: 0;
-
+  width: 70;
+  max-width: 1200;
+  margin: 12  auto 40;
   background-color: #dad9d9;
   color: #333333;
-
   font-family: Arial, Helvetica, sans-serif;
-  font-size: 16px;
+  font-size: 16 ;
   line-height: 1.7;
 }
 
-
-/* ---------- Header Image ---------- */
+/* Header Image */
 
 header {
-  width: 100%;
-  margin: 0;
-  padding: 0;
+  width: 100;
 }
 
 #header {
   display: block;
-
-  width: 100%;
-  max-width: 100%;
+  width: 100;
+  max-width: 100;
   height: auto;
 }
 
-
-/* ---------- Images ---------- */
+/* Images */
 
 img {
   display: block;
-
-  max-width: 100%;
+  max-width: 100;
   height: auto;
 }
 
 #project1 img,
 #project2 img {
-  width: 100%;
-  max-width: 850px;
-
-  margin: 25px auto;
+  width: 100;
+  max-width: 850 ;
+  margin: 25  auto;
 }
 
-
-/* ---------- Navigation ---------- */
+/* Navigation */
 
 nav {
   display: flex;
   justify-content: center;
   align-items: center;
   flex-wrap: wrap;
-
-  gap: 25px;
-
-  padding: 15px;
-
+  gap: 25 ;
+  padding: 15 ;
   background-color: #f0efef;
 }
 
 nav a {
   color: #2296af;
-
-  font-family: sans-serif;
   font-weight: bold;
-
   text-decoration: none;
-
-  transition: color 0.2s ease;
 }
 
 nav a:hover {
@@ -98,107 +70,80 @@ nav a:hover {
   text-decoration: underline;
 }
 
-nav a:focus-visible {
-  outline: 2px solid #2296af;
-  outline-offset: 4px;
-}
-
-
-/* ---------- Main Content ---------- */
+/* Main Content */
 
 main {
-  padding: 20px 0;
+  padding: 20  0;
 }
 
 section {
-  padding: 20px 0;
-
-  scroll-margin-top: 20px;
+  padding: 20  0;
+  scroll-margin-top: 20 ;
 }
 
-
-/* ---------- Headings ---------- */
+/* Headings */
 
 h2 {
   color: #2296af;
-
-  font-family: Arial, Helvetica, sans-serif;
-  font-size: 28px;
+  font-size: 28 ;
   font-weight: 600;
-
-  margin-top: 20px;
-  margin-bottom: 20px;
+  margin-top: 20 ;
+  margin-bottom: 20 ;
 }
 
 h3 {
   color: #333333;
-
-  font-family: sans-serif;
-  font-size: 21px;
-
-  margin-top: 25px;
-  margin-bottom: 12px;
+  font-size: 21 ;
+  margin-top: 25 ;
+  margin-bottom: 12 ;
 }
 
-
-/* ---------- Paragraphs ---------- */
+/* Paragraphs */
 
 p {
   font-family: sans-serif;
-  font-size: 16px;
+  font-size: 16 ;
   line-height: 1.8;
-
   margin-top: 0;
-  margin-bottom: 20px;
+  margin-bottom: 20 ;
 }
 
-
-/* ---------- Project Links ---------- */
+/* Project Links */
 
 #project2 a {
   color: #176b7c;
-
   font-weight: bold;
-
   text-decoration: underline;
-  text-underline-offset: 3px;
 }
 
 #project2 a:hover {
   color: #2296af;
 }
 
-
-/* ---------- Horizontal Lines ---------- */
+/* Horizontal Lines */
 
 hr {
   border: 0;
-  border-top: 1px solid #b8b8b8;
-
-  margin: 25px 0;
+  border-top: 1  solid #b8b8b8;
+  margin: 25  0;
 }
 
-
-/* ---------- Footer ---------- */
+/* Footer */
 
 #footer {
-  padding: 20px;
-  margin-bottom: 2px;
-
+  padding: 20 ;
+  margin-bottom: 2 ;
   text-align: center;
-
   background-color: #c9c8c8;
 }
 
 #footer p {
   margin: 0;
-
-  font-size: 14px;
+  font-size: 14 ;
 }
 
 #footer a {
   color: #176b7c;
-
   text-decoration: none;
 }
 
@@ -206,66 +151,58 @@ hr {
   text-decoration: underline;
 }
 
+/* Tablet Screens */
 
-/* ---------- Tablet Screens ---------- */
-
-@media (max-width: 900px) {
-
+ (max-width: 900 ) {
   body {
-    width: 85%;
+    width: 85;
   }
 
   h2 {
-    font-size: 26px;
+    font-size: 26 ;
   }
-
 }
 
+/* Mobile Screens */
 
-/* ---------- Mobile Screens ---------- */
-
-@media (max-width: 600px) {
-
+ (max-width: 600 ) {
   body {
-    width: 94%;
-
-    margin-top: 8px;
-    margin-bottom: 20px;
-
-    font-size: 15px;
+    width: 94;
+    margin-top: 8 ;
+    margin-bottom: 20 ;
+    font-size: 15 ;
   }
 
   nav {
-    gap: 15px;
-    padding: 12px;
+    gap: 15 ;
+    padding: 12 ;
   }
 
   nav a {
-    font-size: 14px;
+    font-size: 14 ;
   }
 
   main {
-    padding: 15px 0;
+    padding: 15  0;
   }
 
   section {
-    padding: 15px 0;
+    padding: 15  0;
   }
 
   h2 {
-    font-size: 23px;
+    font-size: 23 ;
   }
 
   h3 {
-    font-size: 19px;
+    font-size: 19 ;
   }
 
   p {
-    font-size: 15px;
+    font-size: 15 ;
   }
 
   #footer {
-    padding: 15px;
+    padding: 15 ;
   }
-
 }
